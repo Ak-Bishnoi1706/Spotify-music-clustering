@@ -49,6 +49,16 @@ The dataset contains Spotify tracks with multiple audio features:
   - scikit-learn  
 
 ---
+## 📁 Project Structure
+```plaintexxt
+📦 spotify-project
+ ┣ 📜 Analysis.ipynb
+ ┣ 📊 spotify.csv
+ ┣ 📄 README.md
+ ┗ 📄 requirements.txt
+```
+
+--- 
 
 ## 🔄 Project Workflow
 
@@ -87,14 +97,11 @@ graph TD;
 
 ---
 
-## 📁 Project Structure
-```plaintexxt
-📦 spotify-project
- ┣ 📜 Analysis.ipynb
- ┣ 📊 spotify.csv
- ┣ 📄 README.md
- ┗ 📄 requirements.txt
-```
+## 📊 Final Results
+
+- Successfully clustered ~32,000 songs into 6 groups  
+- Identified patterns based on energy, valence, and danceability  
+- Achieved meaningful segmentation of music styles  
 
 ---
 
@@ -109,7 +116,7 @@ graph TD;
 
 1️ Clone Repository
 ```bash
-git clone https://github.com/your-username/spotify-clustering.git
+git clone https://github.com/your-username/spotify-music-clustering.git
 ```
 
 2️⃣ Install Dependencies
@@ -127,14 +134,6 @@ jupyter notebook Analysis.ipynb
 - Data preprocessing is critical for ML models
 - Feature scaling improves clustering performance
 - Visualization helps interpret model output
-
----
-
-## 📊 Final Results
-
-- Successfully clustered ~32,000 songs into 6 groups  
-- Identified patterns based on energy, valence, and danceability  
-- Achieved meaningful segmentation of music styles  
 
 ---
 
